@@ -1,0 +1,554 @@
+*{
+    padding: 0;margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+
+.topmostnav{
+    height: 42px;
+  background-color: black; 
+  padding: 14px 0px 2px 150px;
+  align-items: center;
+  border-bottom: 2px solid  #e1193e;
+  display: flex;
+  justify-content: space-between;
+}
+.iconsdiv{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* margin-left: 930px; */
+    margin-right: 150px;
+}
+.iconsdiv>div{
+    background-color:  #e1193e;
+    margin: 2px 2px 15px 2px;
+    padding: 1px 1px 1px 1px;
+}
+.navbar{
+    height: 90px;
+    background-color: black;
+    display: flex;
+color: white;
+}
+.navoptions{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 150px;
+    gap: 40px;
+}
+
+.mainlogo{
+    width: 100px;
+    height: 80px;
+    margin-left: 110px;
+}
+.memberbtn{
+    background-color:  #e1193e;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    align-items: center;
+}
+
+
+
+
+.mainlogotext{
+    color: white;
+}
+ .carousel-item {
+    height: 700px;
+    position: relative;
+   
+ }
+ 
+
+ .carousel-item img{
+ filter: brightness(50%);
+ }
+
+.carousel-caption{
+    margin-bottom: 220px;
+    /* margin-right: 1300px; */
+    width: 800px;
+    height: 280px;
+    
+
+    
+}
+
+.carousel-caption h5{
+font-size: 50px;
+font-weight: bold;
+margin-right: 300px;
+}
+
+.carousel-caption p{
+font-size: 17px;
+margin-right: 300px;
+}
+
+
+.carousel-caption button{
+background-color:  #e1193e;
+color: white;
+padding: 15px 40px;
+cursor: pointer;
+border: none;
+font-size: 18px;
+margin-right: 300px;
+}
+
+.infoaboutus{
+    margin-bottom: 20px;
+    font-weight: 900;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+.informationmaindiv{
+    display: flex;
+    /* background-color: grey; */
+    width: 100%;
+    /* height: 500px; */
+    padding: 20px 20px 20px;
+}
+.infoimgdiv{
+    height: 700px;
+    margin-left: 100px;
+
+}
+
+.infodiv{
+    /* background-color: red; */
+    padding: 100px 0px 100px 50px;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.infodiv>a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    /* margin-top: 10px; */
+}
+
+.infodiv>a:hover{
+    color:  #e1193e;
+}
+
+.datamain{
+    background-color:  #e1193e;
+    color: white;
+    font-weight: 900;
+    font-size: 55px;
+ clip-path: polygon(0 30%, 100% 0%, 100% 100%, 0% 100%); 
+    width:1200px;
+    padding: 20px;
+    height: 150px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    display: flex;
+    gap: 220px;
+    border: 10px solid blue;
+}
+
+.label{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.joinusmain{
+    height: 500px;
+    margin-top: 50px;
+    text-align: center;
+}
+.joinusmain>p{
+    margin-bottom: 20px;
+    font-weight: 700;
+    color:  #e1193e;
+}
+.joinusmain>h4{
+margin-bottom: 60px;
+font-weight: 900;
+font-size: 35px;
+}
+
+.joinimg{
+    width: 100px;
+    height: 100px;
+    margin-bottom: 30px;
+}
+
+.join{
+    border: 1px solid black;
+    padding: 15px;
+    width: 300px;
+    text-align: center;
+    width: 400px;
+}
+
+.joinuscards{
+    display: flex;
+    height: 400px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.jointitle{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.classmaindiv{
+    /* background-color: rgb(202, 200, 200); */
+    width: 100%;
+    height: 600px;
+    margin-top: 200px;
+}
+
+.classmaindiv>h3{
+    font-size: 35px;
+}
+
+.classtext{
+    text-align: center;
+    font-weight: 600;
+}
+
+.imgbox{
+    width: 490px;
+    height: 365px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.classimgdiv{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 60px;
+}
+
+.imgtext{
+    color: white;
+    font-size: 25px;
+    background-color: black;
+    width: 250px;
+    height: 50px;
+    margin-top: 276px;
+    padding: 5px;
+    font-weight: 800;
+    clip-path: polygon(0% 0%, 100% 0%, 80% 100%, 0% 100%);
+}
+.viewallclasses{
+    text-align: center;
+    margin-top: 30px;
+    color:  #e1193e;
+    font-weight: 700;
+}
+
+.viewallclasses:hover{
+    cursor: pointer;
+}
+
+.pricemaindiv{
+    width: 100%;
+    height: 800px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 60px;
+}
+
+
+.pricingtext{
+    text-align: center;
+    font-weight: 800;
+}
+
+.plandiv{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 40px;
+}
+
+.basicCard{
+    width: 330px;
+    height: 510px;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.basicCard>a{
+    text-decoration: none;
+    color: black;
+    list-style: none;
+      display: block;
+  margin-bottom: 4px;
+    
+}
+
+.basicCard>a:hover{
+    color: red;
+}
+
+
+.getstarted{
+    padding: 10px 40px;
+    background-color: #e1193e;
+    color: white;
+    border: none;
+}
+
+.getstarted:hover{
+    background-color: blue;
+}
+
+.basicCard:hover
+{
+    box-shadow: 0 7px 12px lightgrey;
+
+}
+
+
+.moredetails{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.freeCall{
+    text-decoration: none;
+    font-size: 15px;
+     color:  #e1193e;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-weight: 600;
+
+}
+
+
+.euipments{
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    color: #06233d;
+}
+
+
+.videodiv{
+    background-color: #1d2cb5;
+    width: 100%;
+    height: 500px;
+    text-align: center;
+}
+
+.mainvideodiv{
+    gap: 200px;
+}
+
+.videoone{
+    margin-right: 50px;
+    margin-top: 120px;
+}
+
+.tablediv{
+    margin-top: 200px;
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.testimonial{
+    height: 700px;
+}
+
+
+.testi{
+    height: 550px;
+}
+
+table {
+  width: 1300px;
+
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  /* border: 1px solid black; */
+  padding: 20px; /* or any value you like */
+}
+
+.tablediv table{
+  margin: auto;
+
+}
+
+
+
+
+
+.imganddivimg{
+    width: 350px;
+    height: 270px;
+}
+
+.imganddiv{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+
+}
+
+
+.text{
+    line-height: 2.7;
+    align-items: center;
+        width: 350px;
+    height: 270px;
+}
+
+
+.heading{
+text-align: center;
+margin-bottom: 40px;
+}
+
+.texthover:hover{
+color: #e1193e;
+font-weight: 900;
+}
+
+
+.bmiimage{
+    width: 100%;
+    height: 650px;
+}
+
+.bmi-section {
+  position: relative;
+  width: 100%;
+  max-height: 600px;
+  overflow: hidden;
+  margin-top: 100px;
+}
+
+.bmi-bg-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  filter: brightness(0.6); 
+}
+
+
+.heightclass,
+.weightclass {
+  background-color: transparent;
+  border: 2px solid rgb(186, 177, 177);
+  color: white;
+  padding: 10px;
+  font-size: 16px;
+  width: 250px;
+  outline: none;
+}
+
+.heightclass::placeholder,
+.weightclass::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+
+
+.bmi-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-130%, -50%);
+  color: white;
+  text-align: center;
+  padding: 40px;
+  background-color: #0A113F;
+  border-radius: 20px;
+    width: 500px;
+      max-width: 90%;   
+      
+}
+
+.bmi-overlay input,
+.bmi-overlay button {
+  margin: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.bmi-overlay input {
+  width: 200px;
+
+}
+
+.bmi-buttons button {
+  margin: 0 10px;
+  background-color: #e1193e;
+  color: white;
+  cursor: pointer;
+  
+}
+
+
+.bmi-buttons {
+  margin-top: 20px; /* ✅ Increased top margin for gap between inputs and buttons */
+}
+
+.bmi-buttons button {
+  margin: 0 10px;
+  background-color: #e1193e;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+.py-5{
+    padding: 190px;
+    background-color: #030513;
+    color: white;
+}
+
+.footerlogo{
+    width: 170px;
+    height: 150px;
+    
+}
+
+.logoname{
+    font-size: 15px ;
+    color: #e1193e;
+}
+
+.list>li>a{
+    color: red;
+}
+
+#footerbtn{
+    background-color: #e1193e;
+    padding: 10px 20px;
+    border-radius: 15px;
+    border: none;
+    color: white;
+}
+
+footer .nav-link {
+  color: white !important;
+}
+
+
+footer h5 {
+  color: #e1193e;
+}
