@@ -552,3 +552,201 @@ footer .nav-link {
 footer h5 {
   color: #e1193e;
 }
+
+@media (max-width: 600px) {
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .navoptions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .memberbtn {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .topmostnav {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  /* Carousel Text */
+  .carousel-caption h5 {
+    font-size: 20px;
+  }
+  .carousel-caption p {
+    font-size: 14px;
+  }
+  .carousel-caption button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  /* Info Section */
+  .informationmaindiv {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+  .infoimgdiv {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Data Counters */
+  .datamain, .label {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Join Us Section */
+  .joinuscards {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .join {
+    width: 90%;
+    margin: auto;
+  }
+
+  /* Classes */
+  .classimgdiv {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .imgbox {
+    width: 90%;
+    height: 200px;
+    margin: auto;
+  }
+
+  /* Pricing */
+  .plandiv {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .basicCard {
+    width: 90%;
+    margin: auto;
+  }
+
+  /* More Details */
+  .moredetails {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  /* Video Section */
+  .mainvideodiv {
+    flex-direction: column;
+    align-items: center;
+  }
+  iframe {
+    width: 90%;
+    height: 220px;
+  }
+
+  /* Table */
+  table {
+    font-size: 12px;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  /* Testimonials */
+  .card {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  /* Blog Section */
+  .imganddiv {
+    flex-direction: column;
+    align-items: center;
+  }
+  .imganddivimg {
+    width: 90%;
+    height: auto;
+  }
+  .text {
+    width: 90%;
+    text-align: center;
+  }
+
+  /* BMI Section */
+  .bmi-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+  .bmi {
+    width: 100%;
+  }
+  .bmi input {
+    width: 90%;
+    margin: 8px auto;
+  }
+
+  /* Footer */
+  footer .row {
+    flex-direction: column;
+    text-align: center;
+  }
+  #footerbtn {
+    width: 100%;
+  }
+}
+
+/* Medium devices (tablets: 601px–900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .navbar {
+    flex-direction: column;
+  }
+  .navoptions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .joinuscards, .plandiv, .moredetails, .classimgdiv {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  iframe {
+    width: 80%;
+    height: 280px;
+  }
+
+  .bmi-section {
+    text-align: center;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .navoptions {
+    gap: 15px;
+  }
+
+  .infoimgdiv {
+    width: 50%;
+  }
+
+  .joinuscards, .plandiv {
+    flex-wrap: wrap;
+  }
+
+  iframe {
+    width: 45%;
+  }
+}
